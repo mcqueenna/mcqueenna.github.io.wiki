@@ -1,3 +1,13 @@
 Welcome to the mcqueenna.github.io wiki!
 
-Can you link to issues? #1
+# What about wikis?
+
+## Can you link to issues?
+
+
+
+* not just by typing hash + issue number
+
+Must create a standard markdown link:
+[issue](https://github.com/mcqueenna/mcqueenna.github.io/issues/1)
+
