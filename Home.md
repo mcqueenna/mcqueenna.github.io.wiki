@@ -11,3 +11,4 @@ Welcome to the mcqueenna.github.io wiki!
 Must create a standard markdown link:
 [issue](https://github.com/mcqueenna/mcqueenna.github.io/issues/1)
 
+Edited locally, then pushed to github.
