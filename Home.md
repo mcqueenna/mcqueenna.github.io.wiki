@@ -27,7 +27,7 @@ The purpose of this is to -
 
 ### A popular solution
 
-This guys [gist](https://gist.github.com/yukoff/5220f33123de5e7e428db63ef7025e72) got a lot of views.
+[This guys gist](https://gist.github.com/yukoff/5220f33123de5e7e428db63ef7025e72) got a lot of views.
 
 
 
