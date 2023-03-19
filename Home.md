@@ -25,6 +25,9 @@ The purpose of this is to -
   - where content is linked to issues
 - have these individual wiki's pushed back to a doco repo (using a github action)
 
+### A popular solution
+
+This guys [gist](https://gist.github.com/yukoff/5220f33123de5e7e428db63ef7025e72) got a lot of views.
 
 
 
